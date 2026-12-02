@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Thiago Andrade Cruz | Agentes de IA e automações</title>
+  <meta name="description" content="Portfólio de Thiago Andrade Cruz: agentes de IA para atendimento, automações com n8n e integrações de sistemas via APIs REST e Webhooks.">
+  <meta name="theme-color" content="#0d0f12">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Thiago Andrade Cruz | Agentes de IA e automações">
+  <meta property="og:description" content="Agentes de IA para atendimento, automações com n8n e integrações de sistemas.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230d0f12'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%2334d399'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <a class="skip" href="#projetos">Ir para os projetos</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="#topo" aria-label="Thiago Andrade Cruz, início"><span class="dot" aria-hidden="true"></span>Thiago Cruz</a>
+      <nav aria-label="Principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#como-trabalho">Como trabalho</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contato">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="topo">
+    <section class="hero wrap">
+      <p class="eyebrow">Agentes de IA e automações</p>
+      <h1>Atendimento automatizado que funciona de verdade no dia a dia da clínica.</h1>
+      <p class="lead">Sou Thiago Andrade Cruz. Desenvolvo agentes e assistentes de IA para atendimento, com base em modelos de linguagem existentes, e integro tudo aos sistemas do cliente por APIs REST e Webhooks. Trabalho como freelancer e estudo Análise e Desenvolvimento de Sistemas.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projetos">Ver projetos</a>
+        <a class="btn" href="#contato">Entrar em contato</a>
+      </div>
+      <ul class="stack" aria-label="Tecnologias principais">
+        <li>n8n</li><li>OpenAI</li><li>Redis</li><li>Supabase</li><li>Typebot</li><li>Dify</li><li>APIs REST e Webhooks</li>
+      </ul>
+    </section>
+
+    <section id="projetos" class="wrap section">
+      <h2>Projetos</h2>
+      <p class="sub">Três projetos em produção para clínicas. Os nomes dos clientes e os dados sensíveis foram omitidos. Cada diagrama mostra o caminho de uma mensagem, do paciente até o atendente.</p>
+
+      <article class="project">
+        <div class="meta"><span class="num">01</span><span class="tag">Clínica odontológica</span></div>
+        <h3>Agente SDR de pré-atendimento</h3>
+        <p>Agente de IA no WhatsApp que recebe o paciente, qualifica o lead e o encaminha para o atendimento certo. Roda dentro da plataforma de atendimento do cliente, pela API oficial da Meta.</p>
+        <ul class="points">
+          <li>Pausa a IA assim que um atendente humano assume a conversa e ignora mensagens duplicadas.</li>
+          <li>Transcreve áudios e lê imagens, e junta as mensagens enviadas em sequência antes de responder.</li>
+          <li>Mantém fila, estado e memória por conversa, e valida a resposta antes de enviar.</li>
+          <li>Extrai os dados do paciente, aplica a tag, direciona à fila certa e registra uma ficha interna para o atendente.</li>
+        </ul>
+        <figure class="diagram">
+          <a href="projetos/agente-sdr-clinica/diagrama.png" target="_blank" rel="noopener"><img src="projetos/agente-sdr-clinica/diagrama.png" width="1400" height="590" loading="lazy" alt="Diagrama do agente SDR: paciente, plataforma do cliente, entrada e travas, tipo de mensagem, buffer, agente de IA e encaminhamento, com Redis, Supabase e OpenAI."></a>
+          <figcaption>Arquitetura simplificada. Clique para abrir em tamanho real.</figcaption>
+        </figure>
+        <ul class="chips"><li>n8n</li><li>OpenAI</li><li>Redis</li><li>Supabase</li><li>API oficial da Meta</li></ul>
+      </article>
+
+      <article class="project">
+        <div class="meta"><span class="num">02</span><span class="tag">Venda de planos</span></div>
+        <h3>Agente de triagem para venda de planos</h3>
+        <p>Frente de venda de planos de uma clínica odontológica. A mesma base do agente SDR, com regras próprias para a triagem do lead e o encaminhamento ao setor comercial.</p>
+        <ul class="points">
+          <li>Lembra o nome que o lead já informou, para não perguntar duas vezes.</li>
+          <li>Confere e corrige a triagem antes de enviar a resposta.</li>
+          <li>Aplica as tags de cidade e plano no atendimento e envia a imagem do plano uma única vez por conversa.</li>
+          <li>Gera a ficha interna uma vez por conversa e transfere ao setor responsável.</li>
+        </ul>
+        <figure class="diagram">
+          <a href="projetos/plano-vida-triagem-planos/diagrama.png" target="_blank" rel="noopener"><img src="projetos/plano-vida-triagem-planos/diagrama.png" width="1400" height="560" loading="lazy" alt="Diagrama do agente de triagem para venda de planos, do lead ao atendente, passando por entrada e travas, buffer, agente de IA e encaminhamento."></a>
+          <figcaption>Arquitetura simplificada. Clique para abrir em tamanho real.</figcaption>
+        </figure>
+        <ul class="chips"><li>n8n</li><li>OpenAI</li><li>Redis</li><li>Supabase</li><li>API oficial da Meta</li></ul>
+      </article>
+
+      <article class="project">
+        <div class="meta"><span class="num">03</span><span class="tag">Clínica</span></div>
+        <h3>Agente de pré-atendimento e agendamento</h3>
+        <p>Agente que atende fora do expediente da atendente e se integra ao sistema de gestão da clínica, o SaúdeViaNet, para tratar horários e consultas.</p>
+        <ul class="points">
+          <li>Só atua fora do horário da atendente e passa a conversa a um humano quando necessário.</li>
+          <li>Consulta horários livres e marca a consulta no sistema da clínica.</li>
+          <li>Na remarcação, busca o cadastro do paciente e confirma a identidade pelo telefone e pelo CPF.</li>
+          <li>Extrai os dados do paciente e transfere a conversa ao setor responsável.</li>
+        </ul>
+        <figure class="diagram">
+          <a href="projetos/agente-agendamento-clinica/diagrama.png" target="_blank" rel="noopener"><img src="projetos/agente-agendamento-clinica/diagrama.png" width="1400" height="560" loading="lazy" alt="Diagrama do agente de pré-atendimento e agendamento, com integração ao SaúdeViaNet, Redis, Supabase e OpenAI."></a>
+          <figcaption>Arquitetura simplificada. Clique para abrir em tamanho real.</figcaption>
+        </figure>
+        <ul class="chips"><li>n8n</li><li>OpenAI</li><li>Redis</li><li>Supabase</li><li>SaúdeViaNet</li></ul>
+      </article>
+    </section>
+
+    <section id="como-trabalho" class="wrap section">
+      <h2>Como eu trabalho</h2>
+      <div class="grid3">
+        <div class="card"><h3>Sobre modelos de linguagem existentes</h3><p>Uso modelos prontos, como os da OpenAI e o Claude. Meu trabalho está em orquestrar, dar contexto, criar travas e integrar com os sistemas do cliente. Não treino modelos próprios.</p></div>
+        <div class="card"><h3>Humano sempre no controle</h3><p>A IA para de responder quando um atendente assume a conversa, e cada caso sensível é encaminhado com os dados já organizados.</p></div>
+        <div class="card"><h3>Pensado para custo e escala</h3><p>Controle de fila e de duplicidades por conversa, para o agente não responder em dobro nem gastar mensagens à toa.</p></div>
+      </div>
+    </section>
+
+    <section id="habilidades" class="wrap section">
+      <h2>Habilidades</h2>
+      <div class="grid3">
+        <div class="card"><h3>IA e agentes</h3><ul class="plain"><li>Agentes e assistentes de IA para atendimento</li><li>Agentes SDR para qualificação de leads</li><li>Experiência com o Claude</li></ul></div>
+        <div class="card"><h3>Automação e integração</h3><ul class="plain"><li>n8n</li><li>Typebot e Dify</li><li>APIs REST e Webhooks</li></ul></div>
+        <div class="card"><h3>Dados e código</h3><ul class="plain"><li>Redis e Supabase</li><li>SQL</li><li>Python (básico)</li></ul></div>
+      </div>
+    </section>
+
+    <section id="contato" class="wrap section contact">
+      <h2>Vamos conversar</h2>
+      <p class="sub">Tem um atendimento que poderia ser automatizado? Me escreva.</p>
+      <a class="btn primary" href="mailto:thiagosantanadedeus@gmail.com">thiagosantanadedeus@gmail.com</a>
+    </section>
+  </main>
+
+  <footer class="wrap foot">
+    <p>© <span id="ano">2026</span> Thiago Andrade Cruz. Os nomes de clientes e os dados sensíveis foram omitidos.</p>
+  </footer>
+  <script>document.getElementById('ano').textContent = new Date().getFullYear();</script>
+</body>
+</html>
