@@ -58,6 +58,8 @@ h2{font-size:30px;letter-spacing:-.01em;margin:0 0 10px}
 .plain li::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--accent);margin-right:10px;vertical-align:middle}
 
 .contact{text-align:left}
+.cv-links{color:var(--muted);margin:18px 0 0;font-size:15px}
+.cv-links a{color:var(--accent);text-decoration:underline;text-underline-offset:3px}
 .foot{padding-top:24px;padding-bottom:48px;border-top:1px solid var(--border);color:var(--muted);font-size:13px}
 
 @media (max-width:820px){

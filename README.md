@@ -25,8 +25,14 @@ Os agentes usam modelos de linguagem existentes, como os da OpenAI. O trabalho e
 ```
 index.html              site do portfólio (GitHub Pages)
 assets/                 estilos
+curriculo/              currículo em PDF (português e inglês)
 projetos/<projeto>/     README e diagrama de cada projeto
 ```
+
+## Currículo
+
+- [Português (PDF)](curriculo/Thiago-Andrade-Cruz-CV-PT.pdf)
+- [English (PDF)](curriculo/Thiago-Andrade-Cruz-CV-EN.pdf)
 
 ## Contato
 
